@@ -21,8 +21,8 @@ http://stream.mcquack.net/380/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ 14 (Kanal 14)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel14-il.png" tvg-id="channel14.il" tvg-country="IL" group-title="Israel",ערוץ 14
 https://ch14.medonecdn.net/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="i24NEWS עברית" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24hebrew.il" tvg-country="IL" group-title="Israel",i24NEWS
-https://i24newshebrew-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
-#EXTINF:-1 tvg-name="כנסת 99 (Knesset)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/knesset-channel-il.png" tvg-id="knesset.il" tvg-country="IL" group-title="Israel",כנסת 99
+https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-name="כנסת 99 (Knesset)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/knesset-channel-il.png" tvg-id="knesset.il" tvg-country="IL" group-title="Israel",כנסת 99 
 http://stream.mcquack.net/48/index.m3u8
 #EXTINF:-1 tvg-name="ויוה פרימיום (Viva Premium)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/viva-premium-il.png" tvg-id="vivapremium.il" tvg-country="IL" group-title="Israel",ויוה פרימיום
 http://stream.mcquack.net/43/index.m3u8
@@ -37,4 +37,12 @@ http://stream.mcquack.net/46/index.m3u8
 #EXTINF:-1 tvg-name="זום (Zoom)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/zoom-il.png" tvg-id="zoom.il" tvg-country="IL" group-title="Israel",זום
 http://stream.mcquack.net/377/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ 9 (Kanal 9)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel9-il.png" tvg-id="channel9.il" tvg-country="IL" group-title="Israel",ערוץ 9
-http://stream.mcquack.net/20/index.m3u8
+https://contact.gostreaming.tv/Con-11/index.m3u8
+#EXTINF:-1 tvg-name="Relaxing Nature 4K" tvg-id="Relaxing.Nature" tvg-language="eng" group-title="Israel",Relaxing Nature 4K
+http://stream.mcquack.net/459/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ הקומדיות (Comedy Channel)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL" group-title="Israel",ערוץ הקומדיות
+https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ הריאליטי (Reality Channel)" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" tvg-id="reality.il" tvg-country="IL" group-title="Israel",ערוץ הריאליטי
+https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ הנופש (Vacation Channel)" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" tvg-id="norfesh.il" tvg-country="IL" group-title="Israel",ערוץ הנופש
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
