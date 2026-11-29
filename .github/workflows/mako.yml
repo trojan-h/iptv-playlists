@@ -1,4 +1,4 @@
-name: Keshet 12
+name: mako (Keshet 12, Channel 24)
 
 on:
   schedule:
@@ -8,17 +8,17 @@ on:
 permissions:
   contents: write
 
-concurrency: keshet12
+concurrency: mako
 
 jobs:
   holen:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 keshet12.py
+      - run: python3 mako.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add keshet12.m3u8
-          git commit -q -m "Keshet 12: neuer Schlüssel" || exit 0
+          git add keshet12.m3u8 channel24.m3u8
+          git commit -q -m "mako: neue Schlüssel" || exit 0
           git push
