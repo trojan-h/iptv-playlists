@@ -27,8 +27,11 @@ def hole(url, ua):
 
 def schreibe(datei, adresse, seite):
     if seite:
-        treffer = re.search(r'"contentUrl":"(https://[^"]+akamaized\.net/[^"?]+\.m3u8)', hole(seite, BROWSER))
-        adresse = treffer[1] if treffer else adresse
+        try:        # die Seite bricht manchmal mitten in der Antwort ab - dann gilt die bekannte Adresse
+            treffer = re.search(r'"contentUrl":"(https://[^"]+akamaized\.net/[^"?]+\.m3u8)', hole(seite, BROWSER))
+            adresse = treffer[1] if treffer else adresse
+        except Exception as e:
+            print(datei, "Seite nicht gelesen, bekannte Adresse:", e)
     pfad = urllib.parse.urlsplit(adresse).path
     antwort = json.loads(hole("https://mass.mako.co.il/ClicksStatistics/entitlementsServicesV2.jsp?et=ngt&rv=AKAMAI&lp="
                               + urllib.parse.quote(pfad), BROWSER))
