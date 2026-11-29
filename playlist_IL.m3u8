@@ -34,7 +34,8 @@ https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 # Argentinien (Jonas): Telefe gibt es offiziell nur in Argentinien (Mediastream mit Geo-Sperre),
 # deshalb Weiterverbreitungen aus iptv-org - laufende Adresse zuerst. 181.224… ist ein MPEG-TS-Strom
-# (kein HLS): spielt in der Fire-App, nicht auf Apple TV
+# (kein HLS): spielt in der Fire-App, nicht auf Apple TV. Vorn je die schnellste Adresse aus
+# einer GitHub-Suche (29.11.2026: 1080p, laedt 1,6- bis 2,8-mal schneller als Echtzeit)
 #EXTINF:-1 tvg-name="ערוץ הקומדיות (Comedy Channel)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL" group-title="Israel;בידור",ערוץ הקומדיות
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הריאליטי (Reality Channel)" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" tvg-id="reality.il" tvg-country="IL" group-title="Israel;בידור",ערוץ הריאליטי
@@ -96,9 +97,11 @@ https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/in
 #EXTINF:-1 tvg-name="Foody" tvg-logo="https://images.open-epg.com/18748363.png" tvg-id="foody.il" tvg-country="IL" group-title="Israel;לייף סטייל",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
 http://181.224.255.210:8001/play/a0q5
 http://45.173.231.22:8000/play/a053/index.m3u8
 #EXTINF:-1 tvg-name="Telefe Buenos Aires" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Buenos Aires
+http://45.134.141.161:80/ARG/TELEFE_HD/index.m3u8
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-name="Telefe Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeInternacional.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Internacional
 http://190.108.83.69:8000/play/a08l/index.m3u8
