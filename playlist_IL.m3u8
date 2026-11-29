@@ -32,6 +32,8 @@ https://n-121-7.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-name="i24NEWS Français" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24french.il" tvg-country="IL" group-title="Israel;חדשות",i24NEWS Français
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
+# Argentinien (Jonas): Telefe gibt es offiziell nur in Argentinien (Mediastream mit Geo-Sperre),
+# deshalb Weiterverbreitungen aus iptv-org - laufende Adresse zuerst
 #EXTINF:-1 tvg-name="ערוץ הקומדיות (Comedy Channel)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL" group-title="Israel;בידור",ערוץ הקומדיות
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הריאליטי (Reality Channel)" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" tvg-id="reality.il" tvg-country="IL" group-title="Israel;בידור",ערוץ הריאליטי
@@ -92,3 +94,9 @@ http://stream.mcquack.net/47/index.m3u8
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
 #EXTINF:-1 tvg-name="Foody" tvg-logo="https://images.open-epg.com/18748363.png" tvg-id="foody.il" tvg-country="IL" group-title="Israel;לייף סטייל",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe
+http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://45.173.231.22:8000/play/a053/index.m3u8
+#EXTINF:-1 tvg-name="Telefe Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeInternacional.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Internacional
+http://190.108.83.69:8000/play/a08l/index.m3u8
+http://200.115.120.1:8000/play/ca016/index.m3u8
