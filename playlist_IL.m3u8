@@ -1,17 +1,17 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz"
 
-#EXTINF:-1 tvg-name="כאן 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/3840px-Kan11Logo.svg.png" tvg-id="channel11.il" tvg-country="IL" group-title="Israel",כאן
+#EXTINF:-1 tvg-name="כאן 11" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/kan11-il.png" tvg-id="channel11.il" tvg-country="IL" group-title="Israel",כאן
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="קשת 12" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/f/f0/Keshet12_2018.svg/3840px-Keshet12_2018.svg.png" tvg-id="channel12.il" tvg-country="IL" group-title="Israel",קשת
+#EXTINF:-1 tvg-name="קשת 12" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/keshet12-il.png" tvg-id="channel12.il" tvg-country="IL" group-title="Israel",קשת
 http://stream.mcquack.net/294/index.m3u8
 #EXTINF:-1 tvg-name="רשת 13" tvg-logo="https://i.imgur.com/eFM3bTq.png" tvg-id="channel13.il" tvg-country="IL" group-title="Israel",רשת
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
 https://dsk76kvc9kie6.cloudfront.net/media/87f59c77-03f6-4bad-a648-897e095e7360/profile/5/profileManifest.m3u8
 #EXTINF:-1 tvg-name="HOT Zone" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/hot-zone-il.png" tvg-id="hotzone.il" tvg-country="IL" group-title="Israel",HOT Zone
 http://stream.mcquack.net/379/index.m3u8
-#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HotNewLogo.svg/250px-HotNewLogo.svg.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel",HOT Drama
+#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel",HOT Drama
 http://stream.mcquack.net/381/index.m3u8
-#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel",כאן חינוכית
+#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel",כאן חינוכית
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Good Life" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/good-life-channel-il.png" tvg-id="goodlifeplus.il" tvg-country="IL" group-title="Israel",החיים הטובים
 http://stream.mcquack.net/47/index.m3u8
