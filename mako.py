@@ -1,4 +1,4 @@
-"""Holt die Live-Streams von mako (Keshet 12, Channel 24) und schreibt je eine .m3u8.
+"""Holt die Live-Streams von mako (Keshet 12, Channel 24, Themenkanaele) und schreibt je eine .m3u8.
 
 mako gibt die Hauptliste nur mit Ticket heraus (15 Minuten gueltig). Die
 Varianten darin tragen einen 24-Stunden-Schluessel, der an den User-Agent
@@ -16,7 +16,10 @@ SENDER = [
     ("keshet12.m3u8", "https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/index.m3u8",
      "https://www.mako.co.il/mako-vod-live-tv/VOD-6540b8dcb64fd31006.htm"),
     ("channel24.m3u8", "https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/ch24live/index.m3u8", None),
-]
+] + [(f"{name}.m3u8", f"https://mako-streaming.akamaized.net/evrideo/hls/live/20001278/{pfad}/index.m3u8", None) for name, pfad in (
+    # Themenkanaele von Keshet/FreeTV (ohne eigene Seite bei mako)
+    ("eretz_nehederet", "erets"), ("sabri_maranan", "savri"), ("free_comedy", "free_comedy"),
+    ("free_drama", "free_drama"), ("free_music", "free_music"), ("free_food", "free_food"))]
 
 
 def hole(url, ua):
