@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/sabri_maranan.m3u
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_comedy.m3u8
 #EXTINF:-1 tvg-name="HOT Zone" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot-zone.png" tvg-id="hotzone.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",HOT Zone
 http://stream.mcquack.net/379/index.m3u8
-#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot.png?v=2" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",HOT Drama
+#EXTINF:-1 tvg-name="HOT Drama" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/hot-drama.png" tvg-id="hothbo.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",HOT Drama
 http://stream.mcquack.net/381/index.m3u8
 #EXTINF:-1 tvg-name="Yes Movies Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/yes-movies-action-il.png" tvg-id="yesmoviesaction.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",Yes Movies Action
 http://stream.mcquack.net/380/index.m3u8
@@ -66,7 +66,7 @@ https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_drama.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="ויוה (Viva Telenovelas)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/viva.png" tvg-id="viva.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",ויוה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit.png?v=2" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;ילדים",כאן חינוכית
+#EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit-hell.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;ילדים",כאן חינוכית
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Hop!" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/hop-il.png" tvg-id="Hop.il@SD" tvg-country="IL" group-title="Israel;ילדים",Hop!
 http://stream.mcquack.net/44/index.m3u8
