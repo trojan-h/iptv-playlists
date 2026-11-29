@@ -85,6 +85,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist
 #EXTINF:-1 tvg-name="One Edge" tvg-logo="https://images.open-epg.com/x1761.png" tvg-id="oneedge.il" tvg-country="IL" group-title="Israel;ספורט",One Edge
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="ערוץ 24 (Kanal 24)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel-24-il.png" tvg-id="tve.il" tvg-country="IL" group-title="Israel;מוזיקה",ערוץ 24
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/channel24.m3u8
 http://stream.mcquack.net/42/index.m3u8
 #EXTINF:-1 tvg-name="הערוץ הים תיכוני (Yam Tichoni)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/mediterranean-channel-il.png" tvg-id="yamtichoni.il" tvg-country="IL" group-title="Israel;מוזיקה",הערוץ הים תיכוני
 http://stream.mcquack.net/46/index.m3u8
