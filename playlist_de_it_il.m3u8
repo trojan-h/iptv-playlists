@@ -616,6 +616,24 @@ https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/in
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הנופש (Vacation Channel)" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" tvg-id="norfesh.il" tvg-country="IL" group-title="Israel",ערוץ הנופש
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
+#EXTINF:-1 tvg-name="ערוץ ארץ נהדרת (Eretz Nehederet)" tvg-logo="https://images.open-epg.com/x1746.png" tvg-id="greatcountry.il" tvg-country="IL" group-title="Israel",ארץ נהדרת
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/eretz_nehederet.m3u8
+#EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://images.open-epg.com/x1743.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel",סברי מרנן
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/sabri_maranan.m3u8
+#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://images.open-epg.com/x1747.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel",FreeTV קומדיה
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_comedy.m3u8
+#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://images.open-epg.com/x1749.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel",FreeTV דרמה
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_drama.m3u8
+#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="" tvg-country="IL" group-title="Israel",FreeTV מוזיקה
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_music.m3u8
+#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://images.open-epg.com/x1750.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel",FreeTV אוכל
+#EXTVLCOPT:http-user-agent=Zapper/1.0
+https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_food.m3u8
 #EXTINF:-1 tvg-name="DELUXE MUSIC" tvg-logo="https://i.imgur.com/E65GQN9.png" tvg-id="DELUXEMUSIC.de" tvg-country="DE" group-title="Music",DELUXE MUSIC
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 tvg-name="DELUXE MUSIC RAP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-rap-de.png" tvg-id="DELUXERAP.de" tvg-country="DE" group-title="Music",DELUXE MUSIC RAP
