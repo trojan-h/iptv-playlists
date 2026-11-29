@@ -1,0 +1,24 @@
+name: Keshet 12
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"      # Schluessel gilt 24 h, alle 4 h erneuern
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: keshet12
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 keshet12.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add keshet12.m3u8
+          git commit -q -m "Keshet 12: neuer Schlüssel" || exit 0
+          git push
