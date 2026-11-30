@@ -1,17 +1,15 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
-
-# variants
 #EXT-X-STREAM-INF:RESOLUTION=640x360,BANDWIDTH=662200,CODECS="avc1.4d401f,mp4a.40.2",AVERAGE-BANDWIDTH=662200,FRAME-RATE=25
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/0/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/0/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
 #EXT-X-STREAM-INF:RESOLUTION=768x432,BANDWIDTH=965800,CODECS="avc1.4d4028,mp4a.40.2",AVERAGE-BANDWIDTH=965800,FRAME-RATE=25
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/1/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/1/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
 #EXT-X-STREAM-INF:RESOLUTION=1024x576,BANDWIDTH=1522400,CODECS="avc1.4d4028,mp4a.40.2",AVERAGE-BANDWIDTH=1522400,FRAME-RATE=25
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/2/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/2/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
 #EXT-X-STREAM-INF:RESOLUTION=1280x720,BANDWIDTH=2332000,CODECS="avc1.4d4028,mp4a.40.2",AVERAGE-BANDWIDTH=2332000,FRAME-RATE=25
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/3/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/3/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
 #EXT-X-STREAM-INF:RESOLUTION=1280x720,BANDWIDTH=3546400,CODECS="avc1.640020,mp4a.40.2",AVERAGE-BANDWIDTH=3546400,FRAME-RATE=50
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/4/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/4/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
 #EXT-X-STREAM-INF:RESOLUTION=1920x1080,BANDWIDTH=4153600,CODECS="avc1.64002a,mp4a.40.2",AVERAGE-BANDWIDTH=4153600,FRAME-RATE=50
-https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/5/hdntl=exp=1796140379~acl=%2f*~data=hdntl~hmac=c42a193628402476b832c6d35c8d3a0c2fa05313f1cf2e192277512256290c92/profileManifest.m3u8?_uid=606394ae-02ad-4ec3-afa4-02f3905a581a&rK=b5&_did=5f003c85-a379-845c-3e4a-6bd96390ab44
+https://mako-streaming.akamaized.net/stream/hls/live/20000821/k12rh-dvr/profile/5/hdntl=exp=1796156660~acl=%2f*~data=hdntl~hmac=5949779774427ce5f9d13e9964ced68f41fbbd3d3aa28e768a894e7d791459e6/profileManifest.m3u8?_uid=86c567a8-3f81-480c-a0d6-8415b45d2d8f&rK=b7&_did=8430d32a-011d-1932-2142-ce7ad9219291
