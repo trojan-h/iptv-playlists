@@ -22,10 +22,10 @@ SENDER = [
     ("free_drama", "free_drama"), ("free_music", "free_music"), ("free_food", "free_food"))]
 
 
-def hole(url, ua):
+def hole(url, ua, n=-1):
     anfrage = urllib.request.Request(url, headers={"User-Agent": ua, "Referer": "https://www.mako.co.il/"})
     with urllib.request.urlopen(anfrage, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+        return r.read(n).decode("utf-8", "replace")
 
 
 def schreibe(datei, adresse, seite):
@@ -45,7 +45,9 @@ def schreibe(datei, adresse, seite):
     varianten = [z for z in zeilen if z.startswith("http")]
     if not varianten:
         raise ValueError("keine Varianten in der Antwort")
-    hole(varianten[-1], UA)          # wirft bei 403
+    # Wirft bei 403. Nur der Anfang: Keshets DVR-Liste ist ueber 400 KB, beim
+    # ganzen Laden brach die Verbindung manchmal ab (IncompleteRead)
+    hole(varianten[-1], UA, 2048)
     with open(datei, "w", encoding="utf-8") as f:
         f.write("\n".join(zeilen) + "\n")
     print(datei, len(varianten), "Varianten,", adresse)
