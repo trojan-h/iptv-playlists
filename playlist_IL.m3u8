@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.open-epg.com/files/israel.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://www.open-epg.com/files/argentina.xml.gz,https://i.mjh.nz/PlutoTV/ar.xml.gz"
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/israel.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz,https://www.open-epg.com/files/argentina.xml.gz"
 
 #EXTINF:-1 tvg-name="ערוץ 9 (Kanal 9)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/channel9-il.png" tvg-id="channel9.il" tvg-country="IL" group-title="Israel;כללי",ערוץ 9
 https://contact.gostreaming.tv/Con-11/index.m3u8
@@ -100,25 +100,17 @@ https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_food.m3u8
 #EXTINF:-1 tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
 http://181.224.255.210:8001/play/a0q5
-http://45.173.231.22:8000/play/a053/index.m3u8
 #EXTINF:-1 tvg-name="Telefe Buenos Aires" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Buenos Aires
 http://45.134.141.161:80/ARG/TELEFE_HD/index.m3u8
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-name="Telefe Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeInternacional.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Internacional
 http://190.108.83.69:8000/play/a08l/index.m3u8
-http://200.115.120.1:8000/play/ca016/index.m3u8
 # Argentinien: Musik (Jonas 29.11.2026) - aus iptv-org und einer GitHub-Suche, je Sender alle
 # laufenden Adressen, offizielle Server zuerst
 #EXTINF:-1 tvg-name="MusicTop" tvg-logo="https://cdn.mitvstatic.com/channels/ar_musictop_m.png" tvg-id="MusicTop.ar" tvg-country="AR" group-title="Israel;ארגנטינה",MusicTop
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
-#EXTINF:-1 tvg-name="CM – El Canal de la Música" tvg-logo="https://i.imgur.com/gwpETyS.png" tvg-id="CanaldelaMusica.ar" tvg-country="AR" group-title="Israel;ארגנטינה",CM – El Canal de la Música
-https://g1.proy-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true
-https://prepublish.f.qaotic.net/b08/ngrp:CM_CanaldelaMusica-100044_all/CM_CanaldelaMusica-100044_720p.m3u8
-#EXTINF:-1 tvg-name="Vorterix" tvg-logo="https://i.imgur.com/RWL10TG.png" tvg-country="AR" group-title="Israel;ארגנטינה",Vorterix
-https://g4.mc-hor.transport.edge-access.net/a08/ngrp:vorterix_video1-20057_all/Playlist.m3u8?sense=true
-https://prepublish.f.qaotic.net:443/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_720p.m3u8
 #EXTINF:-1 tvg-name="La 100" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/la100.png" tvg-id="RadioLa100.ar" tvg-country="AR" group-title="Israel;ארגנטינה",La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8?PlaylistM3UCL
@@ -153,20 +145,7 @@ https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-name="Radiocanal San Francisco" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/radiocanal.png" tvg-country="AR" group-title="Israel;ארגנטינה",Radiocanal San Francisco
 http://204.199.3.2/.m3u8
-#EXTINF:-1 tvg-name="Radio TV Neuquén" tvg-logo="https://i.imgur.com/HXBLozl.png" tvg-country="AR" group-title="Israel;ארגנטינה",Radio TV Neuquén
-https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
-# Pluto TV Argentinien (Programm: i.mjh.nz/PlutoTV/ar.xml.gz)
-#EXTINF:-1 tvg-name="Conciertos por Stingray" tvg-logo="https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png" tvg-id="5f85ca40eda1b10007b967cd" tvg-country="AR" group-title="Israel;ארגנטינה",Conciertos por Stingray
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f85ca40eda1b10007b967cd/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png" tvg-id="6047fabfce6e8e00070bcc9f" tvg-country="AR" group-title="Israel;ארגנטינה",MTV Biggest Pop
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6047fabfce6e8e00070bcc9f/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="MTV Classic" tvg-logo="https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png" tvg-id="66a11a21a79dea0008aa90ca" tvg-country="AR" group-title="Israel;ארגנטינה",MTV Classic
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66a11a21a79dea0008aa90ca/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" tvg-id="62b218fc511d4b00070ddc0c" tvg-country="AR" group-title="Israel;ארגנטינה",MTV Flow Latino
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62b218fc511d4b00070ddc0c/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png" tvg-id="66a01b52a4ee27000808ea36" tvg-country="AR" group-title="Israel;ארגנטינה",MTV Rocks
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66a01b52a4ee27000808ea36/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="Stingray Pop Mexicano 80's" tvg-logo="https://images.pluto.tv/channels/6a73b9032cf3064bdf7d3b4e/colorLogoPNG_1788558035360.png" tvg-id="6a73b9032cf3064bdf7d3b4e" tvg-country="AR" group-title="Israel;ארגנטינה",Stingray Pop Mexicano 80's
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a73b9032cf3064bdf7d3b4e/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
-#EXTINF:-1 tvg-name="Stingray Éxitos Regional Mexicano" tvg-logo="https://images.pluto.tv/channels/6a73b8f1744143378ce88eae/colorLogoPNG_1788376177458.png" tvg-id="6a73b8f1744143378ce88eae" tvg-country="AR" group-title="Israel;ארגנטינה",Stingray Éxitos Regional Mexicano
-https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a73b8f1744143378ce88eae/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=63839d82-1af9-4e87-bcd2-2f5a1d96cdd3&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&sid=a52d1c80-896d-4ec1-a3c8-e124dde5c6fa&userId=
+# 30.11.2026 entfernt (Jonas: „manche funktionieren nicht“, geprueft aus Deutschland und Tel Aviv):
+# Pluto TV Argentinien (7 Kanaele) zeigt ausserhalb Lateinamerikas nur eine Sperrtafel, CM und Vorterix
+# sperren (403) alles ausserhalb Argentiniens, Radio TV Neuquen ist aus Israel nicht erreichbar.
+# Alte Eintraege: sicherungen/israel_zusatz.m3u8.bak_argentinien
