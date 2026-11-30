@@ -39,7 +39,9 @@ def schreibe(datei, adresse, seite):
     antwort = json.loads(hole("https://mass.mako.co.il/ClicksStatistics/entitlementsServicesV2.jsp?et=ngt&rv=AKAMAI&lp="
                               + urllib.parse.quote(pfad), BROWSER))
     liste = hole(f"{adresse}?{antwort['tickets'][0]['ticket']}", UA)
-    zeilen = [urllib.parse.urljoin(adresse, z) if z and not z.startswith("#") else z for z in liste.splitlines()]
+    # Kommentare wie „# variants“ weglassen, nur #EXT-Zeilen und Adressen behalten
+    zeilen = [urllib.parse.urljoin(adresse, z) if not z.startswith("#") else z for z in liste.splitlines()
+              if z and (not z.startswith("#") or z.startswith("#EXT"))]
     varianten = [z for z in zeilen if z.startswith("http")]
     if not varianten:
         raise ValueError("keine Varianten in der Antwort")

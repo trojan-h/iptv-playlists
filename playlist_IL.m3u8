@@ -30,10 +30,6 @@ https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 https://kneset.gostreaming.tv/p2-kneset/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="i24NEWS English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/israel/i24-news-il.png" tvg-id="i24english.il" tvg-country="IL" group-title="Israel;חדשות",i24NEWS English
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
-# Argentinien (Jonas): Telefe gibt es offiziell nur in Argentinien (Mediastream mit Geo-Sperre),
-# deshalb Weiterverbreitungen aus iptv-org - laufende Adresse zuerst. 181.224… ist ein MPEG-TS-Strom
-# (kein HLS): spielt in der Fire-App, nicht auf Apple TV. Vorn je die schnellste Adresse aus
-# einer GitHub-Suche (29.11.2026: 1080p, laedt 1,6- bis 2,8-mal schneller als Echtzeit)
 #EXTINF:-1 tvg-name="ערוץ הקומדיות (Comedy Channel)" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL" group-title="Israel;בידור",ערוץ הקומדיות
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-name="ערוץ הריאליטי (Reality Channel)" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" tvg-id="reality.il" tvg-country="IL" group-title="Israel;בידור",ערוץ הריאליטי
@@ -105,8 +101,6 @@ http://45.134.141.161:80/ARG/TELEFE_HD/index.m3u8
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 tvg-name="Telefe Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeInternacional.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe Internacional
 http://190.108.83.69:8000/play/a08l/index.m3u8
-# Argentinien: Musik (Jonas 29.11.2026) - aus iptv-org und einer GitHub-Suche, je Sender alle
-# laufenden Adressen, offizielle Server zuerst
 #EXTINF:-1 tvg-name="MusicTop" tvg-logo="https://cdn.mitvstatic.com/channels/ar_musictop_m.png" tvg-id="MusicTop.ar" tvg-country="AR" group-title="Israel;ארגנטינה",MusicTop
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8?PlaylistM3UCL
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
@@ -145,7 +139,3 @@ https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-name="Radiocanal San Francisco" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/radiocanal.png" tvg-country="AR" group-title="Israel;ארגנטינה",Radiocanal San Francisco
 http://204.199.3.2/.m3u8
-# 30.11.2026 entfernt (Jonas: „manche funktionieren nicht“, geprueft aus Deutschland und Tel Aviv):
-# Pluto TV Argentinien (7 Kanaele) zeigt ausserhalb Lateinamerikas nur eine Sperrtafel, CM und Vorterix
-# sperren (403) alles ausserhalb Argentiniens, Radio TV Neuquen ist aus Israel nicht erreichbar.
-# Alte Eintraege: sicherungen/israel_zusatz.m3u8.bak_argentinien
