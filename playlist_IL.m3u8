@@ -40,14 +40,14 @@ https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/eretz_nehederet.m
 #EXTINF:-1 tvg-name="ערוץ סברי מרנן (Sabri Maranan)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-sabri-maranan.png" tvg-id="sabrimaranan.il" tvg-country="IL" group-title="Israel;בידור",סברי מרנן
 #EXTVLCOPT:http-user-agent=Zapper/1.0
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/sabri_maranan.m3u8
-#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-comedy.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;בידור",FreeTV קומדיה
+#EXTINF:-1 tvg-name="FreeTV קומדיה (Comedy)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-comedy-v2.png" tvg-id="freetvcomedyseries.il" tvg-country="IL" group-title="Israel;בידור",FreeTV קומדיה
 #EXTVLCOPT:http-user-agent=Zapper/1.0
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_comedy.m3u8
 #EXTINF:-1 tvg-name="ויוה (Viva Telenovelas)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/viva.png" tvg-id="viva.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",ויוה
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="ויוה איסטנבול (Viva Istanbul)" tvg-logo="https://cdn.epg.one/img2/88006.png" tvg-id="vivainstanbul.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",ויוה איסטנבול
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-drama.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",FreeTV דרמה
+#EXTINF:-1 tvg-name="FreeTV דרמה (Drama)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-drama-v2.png" tvg-id="freetvdramaseries.il" tvg-country="IL" group-title="Israel;סרטים וסדרות",FreeTV דרמה
 #EXTVLCOPT:http-user-agent=Zapper/1.0
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_drama.m3u8
 #EXTINF:-1 tvg-name="Kan Educational" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/kan-hinuchit-hell.png" tvg-id="kaneducation.il" tvg-country="IL" group-title="Israel;ילדים",כאן חינוכית
@@ -83,14 +83,14 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/channel24.m3u8
 #EXTINF:-1 tvg-name="Music IL" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-music-il.png" tvg-id="music.il" tvg-country="IL" group-title="Israel;מוזיקה",Music IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-music.png" tvg-country="IL" group-title="Israel;מוזיקה",FreeTV מוזיקה
+#EXTINF:-1 tvg-name="FreeTV מוזיקה (Music)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-music-v2.png" tvg-country="IL" group-title="Israel;מוזיקה",FreeTV מוזיקה
 #EXTVLCOPT:http-user-agent=Zapper/1.0
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_music.m3u8
 #EXTINF:-1 tvg-name="ערוץ הנופש (Vacation Channel)" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png" tvg-id="norfesh.il" tvg-country="IL" group-title="Israel;לייף סטייל",ערוץ הנופש
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
 #EXTINF:-1 tvg-name="Foody" tvg-logo="https://images.open-epg.com/18748363.png" tvg-id="foody.il" tvg-country="IL" group-title="Israel;לייף סטייל",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-food.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;לייף סטייל",FreeTV אוכל
+#EXTINF:-1 tvg-name="FreeTV אוכל (Food)" tvg-logo="https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/logos/freetv-food-v2.png" tvg-id="freetvfood.il" tvg-country="IL" group-title="Israel;לייף סטייל",FreeTV אוכל
 #EXTVLCOPT:http-user-agent=Zapper/1.0
 https://raw.githubusercontent.com/trojan-h/iptv-playlists/main/free_food.m3u8
 #EXTINF:-1 tvg-name="Telefe" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="Telefe.ar" tvg-country="AR" group-title="Israel;ארגנטינה",Telefe
